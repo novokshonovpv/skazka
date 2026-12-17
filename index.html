@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10263e">
+  <meta name="description" content="Найди подарок Деда Мороза. Шесть иллюстрированных новогодних загадок.">
+  <title>Найди подарок Деда Мороза</title>
+  <link rel="stylesheet" href="style.css?v=7">
+  <script defer src="sound.js?v=13"></script>
+  <script defer src="game.js?v=14"></script>
+</head>
+<body>
+  <audio id="incoming-call" src="assets/audio/incoming-call.mp3" preload="auto"></audio>
+  <header class="mast">
+    <button class="brand plain" data-action="home" aria-label="На главную"><span aria-hidden="true">❄</span> Новогодний квест</button>
+    <div class="mast-actions">
+      <button class="plain parent-link" data-action="sound" aria-pressed="true">Звук включён</button>
+      <button class="plain parent-link" data-action="guide">Для родителей</button>
+    </div>
+  </header>
+  <main id="app">
+    <section class="hero">
+      <div class="headline"><h1>Найди подарок<br>Деда Мороза</h1></div>
+      <figure class="hero-art"><img src="assets/cover.webp" alt="Дед Мороз с подарком, медвежонок и зайчонок в заснеженной деревне" width="867" height="1300"></figure>
+      <div class="hero-actions"><p>Прочитай письмо, разгадай шесть загадок и отыщи подарок, который спрятал Дед Мороз.</p><button class="primary" data-action="letter">Начать квест</button></div>
+    </section>
+  </main>
+  <footer>❄</footer>
+  <noscript>Включите JavaScript, чтобы пройти квест. <a href="assets/kvest.pdf">Скачать PDF для печати</a></noscript>
+</body>
+</html>
